@@ -408,3 +408,5 @@
 .kb-note .an-ic{color:var(--gold-2);background:rgba(198,161,91,.16)}
 .kb-note b{color:#9a7432}
 .kb-note p{color:var(--emerald)}
+/* v45: الدول العربية فقط — بدون خانة عدد الدول، فتصير اللوحة عمودين في الكمبيوتر */
+@media (min-width:821px){.home .stats-card:has(#stCountriesChip[hidden]){grid-template-columns:auto 1fr}}
