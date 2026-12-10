@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "المكتبة الرقمية - د. عبد العزيز بن غائب",
+  "short_name": "أبو عمر",
+  "description": "مكتبة رقمية مجانية: مؤلفات أبي عمر د. عبد العزيز بن سعيد بن غائب، تُقرأ بتقليب الصفحات كالكتاب المطبوع.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#164e3b",
+  "background_color": "#164e3b",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

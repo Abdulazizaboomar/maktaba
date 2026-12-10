@@ -393,3 +393,18 @@
 @media (max-width:980px){.media-cards,.media-cards[data-n="2"]{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.media-sec{padding-top:30px}.media-cards{gap:10px}.mcard{gap:12px;min-height:0;padding:16px 14px}.mc-ic{width:48px;height:48px;border-radius:13px}.mc-ic svg{width:26px;height:26px}.mc-quran .mc-ic,.mc-quran .mc-ic svg{width:54px;height:54px}.mc-body b{font-size:20px}.mc-quran .mc-body b{font-size:22px}.mc-body small{font-size:13px}.mc-cta{padding:0;width:38px;height:38px;justify-content:center}.mc-cta span{display:none}}
 .mc-prev{position:absolute;top:10px;left:12px;padding:1px 9px;border-radius:999px;background:#fbf4e2;border:1px dashed #d9bf83;color:#6e521c;font-size:11.5px;line-height:1.7}
+
+/* ===== تنبيه المؤلف: حقوق الاختصار والاقتباس (v46) ===== */
+.au-note{display:flex;align-items:flex-start;gap:14px;max-width:540px;margin:22px 0 0;padding:16px 18px;border-radius:16px;background:linear-gradient(135deg,rgba(198,161,91,.16),rgba(198,161,91,.06));border:1px solid rgba(198,161,91,.55);box-shadow:inset -3px 0 0 var(--gold-2);color:var(--ivory);text-align:right}
+.au-note .an-ic{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:rgba(198,161,91,.18);color:#f0c35a}
+.au-note .an-ic svg{width:24px;height:24px}
+.au-note .an-tx{min-width:0}
+.au-note b{display:block;font-size:13px;font-weight:700;letter-spacing:.2px;color:#f0c35a}
+.au-note p{margin:4px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(17px,1.5vw,19.5px);line-height:1.85;color:var(--white);overflow-wrap:anywhere}
+@media (max-width:900px){.hero .au-note{margin-inline:auto}}
+@media (max-width:640px){.au-note{gap:11px;margin-top:16px;padding:13px 14px;border-radius:14px}.au-note .an-ic{width:36px;height:36px;border-radius:10px}.au-note .an-ic svg{width:20px;height:20px}.au-note p{font-size:16.5px;line-height:1.8}}
+/* في صفحات الكتب (خلفية فاتحة) */
+.kb-note{max-width:none;margin-top:22px;background:linear-gradient(135deg,rgba(198,161,91,.14),rgba(198,161,91,.05));color:var(--ink)}
+.kb-note .an-ic{color:var(--gold-2);background:rgba(198,161,91,.16)}
+.kb-note b{color:#9a7432}
+.kb-note p{color:var(--emerald)}
