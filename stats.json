@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-21T05:38Z",
- "total": 516,
- "last28": 55,
+ "updated": "2026-12-21T22:39Z",
+ "total": 520,
+ "last28": 59,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 423
+   "count": 425
   },
   {
    "code": "KW",
    "name": "Kuwait",
-   "count": 16
+   "count": 18
   },
   {
    "code": "QA",
